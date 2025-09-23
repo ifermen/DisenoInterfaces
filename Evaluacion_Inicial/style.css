@@ -5,6 +5,10 @@ body{
     padding: 0;
     margin: 0;
     background-color: rgb(216, 216, 216);
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
 }
 
 header{
@@ -39,7 +43,63 @@ li.nav-active{
     text-decoration: underline;
 }
 
+.banner{
+    display: flex;
+    width: 90%;
+}
+
+#imgGenteFeliz{
+    width:100%;
+}
+
+#divBannerInformation{
+    display: flex;
+    width: auto;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(66, 156, 78);
+    color: white;
+}
+
+#titleBanner{
+    align-self: center;
+    align-content: center;
+    font-size: 3em;
+}
+
+#contentBanner{
+    padding-inline: 40px;
+    font-size: 1.5em;
+}
+
+#condicionesBanner{
+    align-self: flex-end;
+    padding-inline-end: 15px;
+}
+
+main{
+    width: 90%;
+    height: 400px;
+    font-size: 1.5em;
+    display: flex;
+}
+
+#divContentMain{
+    width: 2000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#imgGenteConDinero{
+    width: 100%;
+}
+
 footer{
+    display: flex;
+    justify-content: center;
+    color: white;
+    width: 100%;
     margin-bottom: auto;
     background-color:rgb(34, 34, 34);
 }
