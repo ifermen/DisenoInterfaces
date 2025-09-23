@@ -1,16 +1,25 @@
+/*Estilo de la página entera*/
 *{
     font-family: Arial, Helvetica, sans-serif;
 }
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
 body{
     padding: 0;
     margin: 0;
     background-color: rgb(216, 216, 216);
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-items: center;
     align-items: center;
 }
 
+/*Estilo del encaberzado*/
 header{
     margin: 0;
     width: 100%;
@@ -18,7 +27,7 @@ header{
     display: flex;
 }
 
-h1{
+header h1{
     margin-left: 20px;
     color: rgb(66, 156, 78);
 }
@@ -30,7 +39,7 @@ nav {
     align-items: center
 }
 
-nav ul{
+ul.nav{
     padding: 0;
     margin: 0;
     color: white;
@@ -43,6 +52,20 @@ li.nav-active{
     text-decoration: underline;
 }
 
+a.nav{
+    text-decoration: none;
+    color: white;
+}
+
+/*Contenido del Main*/
+main{
+    width: 90%;
+    font-size: 1.5em;
+    display: flex;
+    flex: 1;
+}
+
+/*Contenido del Main de Index*/
 .banner{
     display: flex;
     width: 90%;
@@ -77,12 +100,6 @@ li.nav-active{
     padding-inline-end: 15px;
 }
 
-main{
-    width: 90%;
-    height: 400px;
-    font-size: 1.5em;
-    display: flex;
-}
 
 #divContentMain{
     width: 2000px;
@@ -95,11 +112,85 @@ main{
     width: 100%;
 }
 
+/*Estilo Main Form*/
+#mainNewAccount{
+    justify-content: center;
+}
+
+#formNewAccount{
+    background-color:rgb(34, 34, 34);
+    color: white;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#formNewAccount h2{
+    display: flex;
+    justify-content: center;
+    color: rgb(66, 156, 78);
+}
+
+.divFormNewAccount{
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.divFormNewAccount input,textarea,select{
+    font-size: 1em;
+}
+
+#divAcceptCondition{
+    flex-direction: row;
+    gap: 5px;
+}
+
+#acceptConditionNewAccount{
+    width: 2em;
+}
+
+#submitNewAccount{
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 2.5em;
+    background-color: white;
+    border-radius: 15px;
+    font-size: 1em;
+}
+
+/*Estilo Mi Cuenta*/
+#mainMyAccount{
+    justify-content: center;
+}
+
+#tableMyAccount{
+    width: 750px;
+}
+
+td{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.ingresoPositivo{
+    color: green;
+}
+
+.ingresoNegativo{
+    color: rgb(185, 0, 0);
+}
+
+/*Estilo pie*/
 footer{
     display: flex;
     justify-content: center;
     color: white;
     width: 100%;
-    margin-bottom: auto;
     background-color:rgb(34, 34, 34);
 }

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I-Bank | Nueva Cuenta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>I-BANK</h1>
+        <nav class="nav">
+            <ul class="nav">
+                <li class="nav"><a class="nav" href="index.html">Inicio</a></li>
+                <li class="nav-active nav"><a class="nav" href="nuevaCuenta.html">Nueva Cuenta</a></li>
+                <li class="nav"><a class="nav" href="miCuenta.html">Mi Cuenta</a></li>
+                <li class="nav"><a class="nav" href="">Enlaces</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="mainNewAccount">
+        <form id="formNewAccount">
+            <h2>Crea una nueva cuenta</h2>
+            <div class="divFormNewAccount">
+                <label for="name">Nomber de la cuenta</label>
+                <input type="text" name="name" id="nameNewAccount" required>
+            </div>
+            <div class="divFormNewAccount">
+                <label for="description">Descripcion de la cuenta (Opcional)</label>
+                <textarea name="description" id="description"></textarea>
+            </div>
+            <div class="divFormNewAccount">
+                <label for="type">Tipo de cuenta</label>
+                <select name="type" id="typeNewAccount" required>
+                    <option value="">-- Selecciona un tipo --</option>
+                    <option value="CurrentAccount">Cuenta Corriente</option>
+                    <option value="SavingsAccount">Cuenta Ahorro</option>
+                    <option value="InvestmentAccount">Cuenta de Iversion</option>
+                </select>
+            </div>
+            <div class="divFormNewAccount" id="divAcceptCondition">
+                <input type="checkbox" name="acceptCondition" id="acceptConditionNewAccount">
+                <label for="acceptCondition">Accepto los terminos y condiciones</label>
+            </div>
+            <input type="submit" value="Enviar" id="submitNewAccount" name="submit">
+        </form>
+    </main>
+    <footer>
+        <p>Esta página es una prueba inicial de Iván Fernández Méndez</p>
+    </footer>
+</body>
+</html>
